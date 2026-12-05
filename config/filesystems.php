@@ -38,8 +38,8 @@ return [
 
         'public' => [
             'driver' => 'local',
-            'root' => realpath('/home/tampanor/public_html/'),
-            'url' => env('APP_URL').'/storage',
+            'root' => env('PUBLIC_FILESYSTEM_ROOT') ?: (realpath('/home/tampanor/public_html/') ?: public_path()),
+            'url' => env('PUBLIC_FILESYSTEM_URL') ?: env('APP_URL', 'http://localhost'),
             'visibility' => 'public',
             'throw' => false,
         ],
