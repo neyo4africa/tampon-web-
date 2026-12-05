@@ -98,6 +98,39 @@
             </div>
         </section>
 
+        <section class="president-profile" aria-labelledby="president-heading">
+            <div class="section-wrap president-profile-grid">
+                <figure class="president-portrait" data-reveal>
+                    <img src="{{ asset('tp-president.png') }}" alt="Akeem Olayiwola, known as Ajala Jalingo" loading="lazy">
+                    <figcaption>
+                        <span>TAMPAN Global President</span>
+                        <strong>Akeem Olayiwola</strong>
+                    </figcaption>
+                </figure>
+                <div class="president-profile-copy" data-reveal>
+                    <p class="section-kicker">Leadership spotlight</p>
+                    <h2 id="president-heading">Akeem Olayiwola <em>“Ajala Jalingo”</em></h2>
+                    <p class="president-profile-role">Global President, TAMPAN</p>
+                    <p>
+                        An Egba-born actor and filmmaker from Ogun State, Akeem Olayiwola is
+                        widely known as Ajala Jalingo. He has been active in the Yoruba movie industry
+                        since the mid-1990s.
+                    </p>
+                    <p>
+                        Before becoming TAMPAN’s Global President, he served in the leadership of the
+                        Lagos State chapter of the Association of Nigerian Theatre Arts Practitioners
+                        (ANTP). Following an earlier election, he was inaugurated on November 25, 2026,
+                        succeeding Bolaji Amusan, popularly known as Mr Latin, after Amusan’s eight-year
+                        tenure.
+                    </p>
+                    <a class="text-link president-profile-source" href="https://punchng.com/tampan-swears-in-new-national-executive/" target="_blank" rel="noopener noreferrer">
+                        Read the inauguration report
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
         <section class="story-section">
             <div class="section-wrap story-grid">
                 <div class="story-visual" data-reveal>
