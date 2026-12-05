@@ -123,7 +123,7 @@
                         succeeding Bolaji Amusan, popularly known as Mr Latin, after Amusan’s eight-year
                         tenure.
                     </p>
-                    <a class="text-link president-profile-source" href="https://punchng.com/tampan-swears-in-new-national-executive/" target="_blank" rel="noopener noreferrer">
+                    <a class="text-link president-profile-source" href="#" target="_blank" rel="noopener noreferrer">
                         Read the inauguration report
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
                     </a>
